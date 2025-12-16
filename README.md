@@ -19,3 +19,5 @@ git checkout master
 git commit -m "Perubahan di master"
 
 Hasil: Git akan menampilkan pesan "Fast-forward" atau pesan merge normal, menunjukkan perubahan dari Baru telah berhasil masuk ke master.
+
+mengubah data pada lokasi A, pada hasil panen dari 1200, menjadi 1500.
