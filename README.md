@@ -16,6 +16,6 @@ Menggabungkan ke master:
 
 git checkout master
 
-git merge Baru
+git commit -m "Perubahan di master"
 
 Hasil: Git akan menampilkan pesan "Fast-forward" atau pesan merge normal, menunjukkan perubahan dari Baru telah berhasil masuk ke master.
